@@ -1,5 +1,5 @@
 <?php
-/* Fichier généré par tools/genHapNames.js de NebzHB/hkLibs depuis @homebridge/hap-nodejs 2.3.0.
+/* Fichier généré par tools/genHapNames.js de NebzHB/hkLibs depuis @homebridge/hap-nodejs 2.3.1.
  * Nom lisible de chaque service et caractéristique HomeKit, et des valeurs possibles, par UUID. Les libellés peuvent être corrigés ici :
  * le script les garde quand on le relance. Ils sont écrits en dur dans __() pour que la CI de traduction de chaque plugin les trouve.
  * Dans un plugin, ce fichier est une copie : le modifier dans NebzHB/hkLibs.
@@ -73,6 +73,7 @@ class hapNames {
 			'00000043-0000-1000-8000-0026BB765291' => __("Lampe", __FILE__), // Lightbulb
 			'00000044-0000-1000-8000-0026BB765291' => __("Gestion de la serrure", __FILE__), // Lock Management
 			'00000045-0000-1000-8000-0026BB765291' => __("Serrure", __FILE__), // Lock Mechanism
+			'00000317-0000-1000-8000-0026BB765291' => "Manufacturer Firmware Update", // Manufacturer Firmware Update — À TRADUIRE : mettre le libellé français dans __()
 			'00000112-0000-1000-8000-0026BB765291' => __("Microphone", __FILE__), // Microphone
 			'00000085-0000-1000-8000-0026BB765291' => __("Détecteur de mouvement", __FILE__), // Motion Sensor
 			'00000266-0000-1000-8000-0026BB765291' => __("Accès NFC", __FILE__), // NFC Access
@@ -176,12 +177,14 @@ class hapNames {
 			'00000224-0000-1000-8000-0026BB765291' => __("Champ de vision diagonal", __FILE__), // Diagonal Field Of View
 			'0000011D-0000-1000-8000-0026BB765291' => __("Zoom numérique", __FILE__), // Digital Zoom
 			'00000136-0000-1000-8000-0026BB765291' => __("Ordre d'affichage", __FILE__), // Display Order
+			'00000330-0000-1000-8000-0026BB765291' => "Error Status", // Error Status — À TRADUIRE : mettre le libellé français dans __()
 			'0000023D-0000-1000-8000-0026BB765291' => __("Retransmissions d'événements maximum", __FILE__), // Event Retransmission Maximum
 			'00000223-0000-1000-8000-0026BB765291' => __("Captures sur événement actives", __FILE__), // Event Snapshots Active
 			'0000023E-0000-1000-8000-0026BB765291' => __("Compteurs de transmission d'événements", __FILE__), // Event Transmission Counters
 			'000000AC-0000-1000-8000-0026BB765291' => __("Filtre à changer", __FILE__), // Filter Change Indication
 			'000000AB-0000-1000-8000-0026BB765291' => __("Durée de vie du filtre", __FILE__), // Filter Life Level
 			'00000052-0000-1000-8000-0026BB765291' => __("Version du firmware", __FILE__), // Firmware Revision
+			'00000318-0000-1000-8000-0026BB765291' => "Firmware Update Enabled", // Firmware Update Enabled — À TRADUIRE : mettre le libellé français dans __()
 			'0000026F-0000-1000-8000-0026BB765291' => __("Protocoles de mise à jour du firmware", __FILE__), // Firmware Update Protocol List
 			'00000234-0000-1000-8000-0026BB765291' => __("Disponibilité de la mise à jour du firmware", __FILE__), // Firmware Update Readiness
 			'00000235-0000-1000-8000-0026BB765291' => __("État de la mise à jour du firmware", __FILE__), // Firmware Update Status
@@ -282,6 +285,7 @@ class hapNames {
 			'00000030-0000-1000-8000-0026BB765291' => __("Numéro de série", __FILE__), // Serial Number
 			'000000CB-0000-1000-8000-0026BB765291' => __("Index de l'étiquette de service", __FILE__), // Service Label Index
 			'000000CD-0000-1000-8000-0026BB765291' => __("Espace de noms de l'étiquette de service", __FILE__), // Service Label Namespace
+			'00000279-0000-1000-8000-0026BB765291' => "Session Transport Endpoint List", // Session Transport Endpoint List — À TRADUIRE : mettre le libellé français dans __()
 			'000000D3-0000-1000-8000-0026BB765291' => __("Durée définie", __FILE__), // Set Duration
 			'00000131-0000-1000-8000-0026BB765291' => __("Configuration du transport de flux de données", __FILE__), // Setup Data Stream Transport
 			'00000118-0000-1000-8000-0026BB765291' => __("Configuration des points de terminaison", __FILE__), // Setup Endpoints
@@ -344,6 +348,8 @@ class hapNames {
 			'00000134-0000-1000-8000-0026BB765291' => __("Visibilité cible", __FILE__), // Target Visibility State
 			'00000036-0000-1000-8000-0026BB765291' => __("Unité de température", __FILE__), // Temperature Display Units
 			'0000021C-0000-1000-8000-0026BB765291' => __("Caméra tierce active", __FILE__), // Third Party Camera Active
+			'00000277-0000-1000-8000-0026BB765291' => "Third Party Camera In Use", // Third Party Camera In Use — À TRADUIRE : mettre le libellé français dans __()
+			'00000276-0000-1000-8000-0026BB765291' => "Third Party Ecosystem Enabled", // Third Party Ecosystem Enabled — À TRADUIRE : mettre le libellé français dans __()
 			'00000704-0000-1000-8000-0026BB765291' => __("Point de contrôle Thread", __FILE__), // Thread Control Point
 			'00000702-0000-1000-8000-0026BB765291' => __("Capacités du nœud Thread", __FILE__), // Thread Node Capabilities
 			'00000706-0000-1000-8000-0026BB765291' => __("Version OpenThread", __FILE__), // Thread OpenThread Version
