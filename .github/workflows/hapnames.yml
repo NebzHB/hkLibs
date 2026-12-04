@@ -16,8 +16,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 24.x
       - name: Télécharger @homebridge/hap-nodejs
@@ -36,7 +36,7 @@ jobs:
             echo 'Les entrées « À TRADUIRE » gardent leur nom anglais, hors de `__()` : la CI de traduction des plugins les ignore jusqu’à ce que leur libellé français soit mis dans `__("…", __FILE__)`.'
           } > /tmp/body.md
       - name: Ouvrir la PR
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@v8
         with:
           branch: hapnames-auto
           base: main
