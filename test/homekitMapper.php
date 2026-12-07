@@ -34,6 +34,14 @@ check('multiprise sans nom', homekitMapper::servicePrefixes([
 	$info, svc(10, '47', [c('25')]), svc(20, '47', [c('25')]), svc(30, '47', [c('25')]),
 ]), [10 => 'Prise 1', 20 => 'Prise 2', 30 => 'Prise 3']);
 
+// services propres au fabricant, sans nom (firmware Satechi) : leur libellé n'est que leur UUID, pas de préfixe ;
+// la prise 2 nommée garde le sien
+check('service inconnu sans nom', homekitMapper::servicePrefixes([
+	$info, svc(10, '47', [c('23', 'Prise A'), c('25')], ['primary' => true]), svc(20, '47', [c('23', 'Prise B'), c('25')]),
+	svc(30, '151909D0-3802-11E4-916C-0800200C9A66', [c('151909D3-3802-11E4-916C-0800200C9A66')], ['typeLabel' => '151909D0-3802-11E4-916C-0800200C9A66']),
+	svc(40, '151909D8-3802-11E4-916C-0800200C9A66', [c('151909D3-3802-11E4-916C-0800200C9A66')], ['typeLabel' => '151909D8-3802-11E4-916C-0800200C9A66']),
+]), [20 => 'Prise B']);
+
 // multiprise nommée : nom propre ; un nom identique à l'accessoire ne compte pas
 check('multiprise nommée', homekitMapper::servicePrefixes([
 	$info, svc(10, '47', [c('23', 'Bureau'), c('25')]), svc(20, '47', [c('23', 'Mon accessoire'), c('25')]),

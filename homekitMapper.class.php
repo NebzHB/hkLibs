@@ -132,6 +132,9 @@ class homekitMapper {
 			}
 		}
 		foreach ($byLabel as $label => $iids) {
+			// service sans nom et de type inconnu (propre au fabricant) : son libellé n'est que son UUID, qui ne dit
+			// rien à l'utilisateur. Pas de préfixe : les noms en double sont numérotés (_2...) à la création.
+			if (preg_match('/^[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}$/i', $label)) continue;
 			foreach ($iids as $i => $iid) $prefixes[$iid] = (count($iids) > 1) ? $label . ' ' . ($i + 1) : $label;
 		}
 		return $prefixes;
