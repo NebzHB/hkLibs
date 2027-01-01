@@ -1,5 +1,5 @@
 <?php
-/* Fichier généré par tools/genHapNames.js de NebzHB/hkLibs depuis @homebridge/hap-nodejs 2.3.1.
+/* Fichier généré par tools/genHapNames.js de NebzHB/hkLibs depuis @homebridge/hap-nodejs 2.4.0.
  * Nom lisible de chaque service et caractéristique HomeKit, et des valeurs possibles, par UUID. Les libellés peuvent être corrigés ici :
  * le script les garde quand on le relance. Ils sont écrits en dur dans __() pour que la CI de traduction de chaque plugin les trouve.
  * Dans un plugin, ce fichier est une copie : le modifier dans NebzHB/hkLibs.
@@ -46,9 +46,20 @@ class hapNames {
 			'0000026A-0000-1000-8000-0026BB765291' => __("Assistant", __FILE__), // Assistant
 			'00000127-0000-1000-8000-0026BB765291' => __("Gestion du flux audio", __FILE__), // Audio Stream Management
 			'00000096-0000-1000-8000-0026BB765291' => __("Batterie", __FILE__), // Battery
+			'00008034-0000-1000-8000-0026BB765291' => __("Gestion du flux AVC de la caméra", __FILE__), // Camera AVC Stream Management
+			'00008000-0000-1000-8000-0026BB765291' => __("Gestion du tampon de la caméra", __FILE__), // Camera Buffer Management
+			'00008010-0000-1000-8000-0026BB765291' => __("Capacités de la caméra", __FILE__), // Camera Capabilities
+			'00008080-0000-1000-8000-0026BB765291' => __("Gestion du certificat client de la caméra", __FILE__), // Camera Client Certificate Management
+			'00008032-0000-1000-8000-0026BB765291' => __("Mode de fonctionnement global de la caméra", __FILE__), // Camera Global Operating Mode
+			'00008050-0000-1000-8000-0026BB765291' => __("Gestion des clés de la caméra", __FILE__), // Camera Key Management
+			'00008021-0000-1000-8000-0026BB765291' => __("Zones de mouvement de la caméra", __FILE__), // Camera Motion Zones
+			'00008031-0000-1000-8000-0026BB765291' => __("Gestion du flux RTP multiniveau de la caméra", __FILE__), // Camera Multi-Tier RTP Stream Management
 			'0000021A-0000-1000-8000-0026BB765291' => __("Mode de fonctionnement de la caméra", __FILE__), // Camera Operating Mode
+			'00008020-0000-1000-8000-0026BB765291' => __("Zones de confidentialité de la caméra", __FILE__), // Camera Privacy Zones
 			'00000204-0000-1000-8000-0026BB765291' => __("Gestion de l'enregistrement de la caméra", __FILE__), // Camera Recording Management
 			'00000110-0000-1000-8000-0026BB765291' => __("Gestion du flux RTP de la caméra", __FILE__), // Camera RTP Stream Management
+			'00008035-0000-1000-8000-0026BB765291' => __("Mode de fonctionnement du capteur de la caméra", __FILE__), // Camera Sensor Operating Mode
+			'00008033-0000-1000-8000-0026BB765291' => __("Gestion du flux WebRTC de la caméra", __FILE__), // Camera WebRTC Stream Management
 			'00000097-0000-1000-8000-0026BB765291' => __("Capteur de CO2", __FILE__), // Carbon Dioxide Sensor
 			'0000007F-0000-1000-8000-0026BB765291' => __("Capteur de CO", __FILE__), // Carbon Monoxide Sensor
 			'0000005A-0000-1000-8000-0026BB765291' => __("Relais cloud", __FILE__), // Cloud Relay
@@ -132,10 +143,26 @@ class hapNames {
 			'000000A4-0000-1000-8000-0026BB765291' => __("Identifiant de l'application associée", __FILE__), // App Matching Identifier
 			'00000269-0000-1000-8000-0026BB765291' => __("Disponibilité de la mise à jour des ressources", __FILE__), // Asset Update Readiness
 			'00000005-0000-1000-8000-0026BB765291' => __("Retour audio", __FILE__), // Audio Feedback
+			'0000805D-0000-1000-8000-0026BB765291' => __("Négociation du flux AVC", __FILE__), // AVC Stream Negotiation
+			'0000805F-0000-1000-8000-0026BB765291' => __("Contrôle du streaming AVC", __FILE__), // AVC Streaming Control
+			'0000805E-0000-1000-8000-0026BB765291' => __("Inscription d'un spectateur au flux AVC", __FILE__), // AVC Viewer Registration
 			'00000068-0000-1000-8000-0026BB765291' => __("Niveau de batterie", __FILE__), // Battery Level
 			'00000008-0000-1000-8000-0026BB765291' => __("Luminosité", __FILE__), // Brightness
+			'00008017-0000-1000-8000-0026BB765291' => __("Commande d'activité du tampon", __FILE__), // Buffer Activity Command
+			'00008014-0000-1000-8000-0026BB765291' => __("Commande d'événement du tampon", __FILE__), // Buffer Event Command
+			'00008015-0000-1000-8000-0026BB765291' => __("Numéro de séquence d'événement du tampon", __FILE__), // Buffer Event Sequence Number
+			'00008013-0000-1000-8000-0026BB765291' => __("Commande d'envoi du tampon", __FILE__), // Buffer Upload Command
 			'00000126-0000-1000-8000-0026BB765291' => __("Événement bouton", __FILE__), // Button Event
+			'00008011-0000-1000-8000-0026BB765291' => __("Capacités de la caméra", __FILE__), // Camera Capabilities
+			'00008082-0000-1000-8000-0026BB765291' => __("Certificat client de la caméra", __FILE__), // Camera Client Certificate
+			'00008083-0000-1000-8000-0026BB765291' => __("État du certificat client de la caméra", __FILE__), // Camera Client Certificate Status
+			'00008081-0000-1000-8000-0026BB765291' => __("Demande de certificat client (CSR) de la caméra", __FILE__), // Camera Client CSR
+			'00008055-0000-1000-8000-0026BB765291' => __("Candidats ICE de la caméra", __FILE__), // Camera ICE Candidates
+			'00008051-0000-1000-8000-0026BB765291' => __("Clé de la caméra", __FILE__), // Camera Key
+			'00008052-0000-1000-8000-0026BB765291' => __("Identifiant de clé de la caméra", __FILE__), // Camera Key ID
 			'0000021D-0000-1000-8000-0026BB765291' => __("Voyant de fonctionnement de la caméra", __FILE__), // Camera Operating Mode Indicator
+			'00008016-0000-1000-8000-0026BB765291' => __("Point de publication des enregistrements de la caméra", __FILE__), // Camera Recording Publishing Point
+			'00008022-0000-1000-8000-0026BB765291' => __("Zones de la caméra", __FILE__), // Camera Zones
 			'00000092-0000-1000-8000-0026BB765291' => __("CO2 détecté", __FILE__), // Carbon Dioxide Detected
 			'00000093-0000-1000-8000-0026BB765291' => __("Niveau de CO2", __FILE__), // Carbon Dioxide Level
 			'00000094-0000-1000-8000-0026BB765291' => __("Pic de CO2", __FILE__), // Carbon Dioxide Peak Level
@@ -153,6 +180,7 @@ class hapNames {
 			'000000E3-0000-1000-8000-0026BB765291' => __("Nom configuré", __FILE__), // Configured Name
 			'00000273-0000-1000-8000-0026BB765291' => __("Surveillance de la connexion", __FILE__), // Connection Health Monitor
 			'0000006A-0000-1000-8000-0026BB765291' => __("État du contact", __FILE__), // Contact Sensor State
+			'00008086-0000-1000-8000-0026BB765291' => __("Capteurs contributeurs", __FILE__), // Contributing Sensors
 			'0000000D-0000-1000-8000-0026BB765291' => __("Seuil de climatisation", __FILE__), // Cooling Threshold Temperature
 			'00000250-0000-1000-8000-0026BB765291' => __("Empreinte cryptographique", __FILE__), // Crypto Hash
 			'000000A9-0000-1000-8000-0026BB765291' => __("État actuel du purificateur", __FILE__), // Current Air Purifier State
@@ -174,6 +202,7 @@ class hapNames {
 			'00000135-0000-1000-8000-0026BB765291' => __("Visibilité actuelle", __FILE__), // Current Visibility State
 			'00000138-0000-1000-8000-0026BB765291' => __("Transport HAP du flux de données", __FILE__), // Data Stream HAP Transport
 			'00000139-0000-1000-8000-0026BB765291' => __("Interruption du transport HAP du flux de données", __FILE__), // Data Stream HAP Transport Interrupt
+			'00008088-0000-1000-8000-0026BB765291' => __("Correction de la distorsion", __FILE__), // Dewarp
 			'00000224-0000-1000-8000-0026BB765291' => __("Champ de vision diagonal", __FILE__), // Diagonal Field Of View
 			'0000011D-0000-1000-8000-0026BB765291' => __("Zoom numérique", __FILE__), // Digital Zoom
 			'00000136-0000-1000-8000-0026BB765291' => __("Ordre d'affichage", __FILE__), // Display Order
@@ -224,6 +253,7 @@ class hapNames {
 			'00000272-0000-1000-8000-0026BB765291' => __("Tampon de métriques plein", __FILE__), // Metrics Buffer Full State
 			'00000021-0000-1000-8000-0026BB765291' => __("Modèle", __FILE__), // Model
 			'00000022-0000-1000-8000-0026BB765291' => __("Mouvement détecté", __FILE__), // Motion Detected
+			'00008087-0000-1000-8000-0026BB765291' => __("Détection de mouvement activée", __FILE__), // Motion Enabled
 			'0000026B-0000-1000-8000-0026BB765291' => __("Bouton multifonction", __FILE__), // Multifunction Button
 			'0000011A-0000-1000-8000-0026BB765291' => __("Muet", __FILE__), // Mute
 			'00000023-0000-1000-8000-0026BB765291' => __("Nom", __FILE__), // Name
@@ -272,6 +302,7 @@ class hapNames {
 			'00000028-0000-1000-8000-0026BB765291' => __("Sens de rotation", __FILE__), // Rotation Direction
 			'00000029-0000-1000-8000-0026BB765291' => __("Vitesse de rotation", __FILE__), // Rotation Speed
 			'0000020E-0000-1000-8000-0026BB765291' => __("État du routeur", __FILE__), // Router Status
+			'00008045-0000-1000-8000-0026BB765291' => __("Contrôle du streaming RTP", __FILE__), // RTP Streaming Control
 			'0000002F-0000-1000-8000-0026BB765291' => __("Saturation", __FILE__), // Saturation
 			'0000008E-0000-1000-8000-0026BB765291' => __("Type d'alarme", __FILE__), // Security System Alarm Type
 			'00000066-0000-1000-8000-0026BB765291' => __("État actuel de l'alarme", __FILE__), // Security System Current State
@@ -282,6 +313,7 @@ class hapNames {
 			'00000117-0000-1000-8000-0026BB765291' => __("Configuration du flux RTP sélectionnée", __FILE__), // Selected RTP Stream Configuration
 			'00000275-0000-1000-8000-0026BB765291' => __("Configuration de maintien de session sélectionnée", __FILE__), // Selected Session Keep-alive Configuration List
 			'00000252-0000-1000-8000-0026BB765291' => __("Configuration de veille sélectionnée", __FILE__), // Selected Sleep Configuration
+			'0000805B-0000-1000-8000-0026BB765291' => __("UUID du capteur", __FILE__), // Sensor UUID
 			'00000030-0000-1000-8000-0026BB765291' => __("Numéro de série", __FILE__), // Serial Number
 			'000000CB-0000-1000-8000-0026BB765291' => __("Index de l'étiquette de service", __FILE__), // Service Label Index
 			'000000CD-0000-1000-8000-0026BB765291' => __("Espace de noms de l'étiquette de service", __FILE__), // Service Label Namespace
@@ -309,11 +341,13 @@ class hapNames {
 			'00000078-0000-1000-8000-0026BB765291' => __("Bloqué", __FILE__), // Status Jammed
 			'00000079-0000-1000-8000-0026BB765291' => __("Batterie faible", __FILE__), // Status Low Battery
 			'0000007A-0000-1000-8000-0026BB765291' => __("Sabotage", __FILE__), // Status Tampered
+			'00008041-0000-1000-8000-0026BB765291' => __("Streaming activé", __FILE__), // Streaming Enabled
 			'00000120-0000-1000-8000-0026BB765291' => __("État du streaming", __FILE__), // Streaming Status
 			'000000C5-0000-1000-8000-0026BB765291' => __("Densité de dioxyde de soufre", __FILE__), // Sulphur Dioxide Density
 			'00000268-0000-1000-8000-0026BB765291' => __("Types de ressources pris en charge", __FILE__), // Supported Asset Types
 			'00000207-0000-1000-8000-0026BB765291' => __("Configuration d'enregistrement audio prise en charge", __FILE__), // Supported Audio Recording Configuration
 			'00000115-0000-1000-8000-0026BB765291' => __("Configuration du flux audio prise en charge", __FILE__), // Supported Audio Stream Configuration
+			'00008044-0000-1000-8000-0026BB765291' => __("Niveaux de flux audio pris en charge", __FILE__), // Supported Audio Stream Tiers
 			'00000205-0000-1000-8000-0026BB765291' => __("Configuration d'enregistrement de la caméra prise en charge", __FILE__), // Supported Camera Recording Configuration
 			'00000144-0000-1000-8000-0026BB765291' => __("Configuration des transitions prise en charge", __FILE__), // Supported Characteristic Value Transition Configuration
 			'00000130-0000-1000-8000-0026BB765291' => __("Configuration du transport de flux de données prise en charge", __FILE__), // Supported Data Stream Transport Configuration
@@ -328,6 +362,7 @@ class hapNames {
 			'00000202-0000-1000-8000-0026BB765291' => __("Configuration du transport de transfert prise en charge", __FILE__), // Supported Transfer Transport Configuration
 			'00000206-0000-1000-8000-0026BB765291' => __("Configuration d'enregistrement vidéo prise en charge", __FILE__), // Supported Video Recording Configuration
 			'00000114-0000-1000-8000-0026BB765291' => __("Configuration du flux vidéo prise en charge", __FILE__), // Supported Video Stream Configuration
+			'00008043-0000-1000-8000-0026BB765291' => __("Niveaux de flux vidéo pris en charge", __FILE__), // Supported Video Stream Tiers
 			'000000B6-0000-1000-8000-0026BB765291' => __("Oscillation", __FILE__), // Swing Mode
 			'0000022F-0000-1000-8000-0026BB765291' => __("Type de tapotement", __FILE__), // Tap Type
 			'000000A8-0000-1000-8000-0026BB765291' => __("Mode du purificateur", __FILE__), // Target Air Purifier State
@@ -371,6 +406,14 @@ class hapNames {
 			'00000211-0000-1000-8000-0026BB765291' => __("Configuration WAN", __FILE__), // WAN Configuration List
 			'00000212-0000-1000-8000-0026BB765291' => __("État WAN", __FILE__), // WAN Status List
 			'000000B5-0000-1000-8000-0026BB765291' => __("Niveau d'eau", __FILE__), // Water Level
+			'00008057-0000-1000-8000-0026BB765291' => __("Nombre de sessions WebRTC actives", __FILE__), // WebRTC Number Of Active Sessions
+			'00008054-0000-1000-8000-0026BB765291' => __("Réponse WebRTC", __FILE__), // WebRTC Provide Answer
+			'00008058-0000-1000-8000-0026BB765291' => __("Nouvelle offre WebRTC", __FILE__), // WebRTC Reoffer
+			'00008053-0000-1000-8000-0026BB765291' => __("Demande d'offre WebRTC", __FILE__), // WebRTC Solicit Offer
+			'00008056-0000-1000-8000-0026BB765291' => __("Contrôle du streaming WebRTC", __FILE__), // WebRTC Streaming Control
+			'0000805A-0000-1000-8000-0026BB765291' => __("Niveaux de flux audio WebRTC pris en charge", __FILE__), // WebRTC Supported Audio Stream Tiers
+			'00008059-0000-1000-8000-0026BB765291' => __("Niveaux de flux vidéo WebRTC pris en charge", __FILE__), // WebRTC Supported Video Stream Tiers
+			'0000805C-0000-1000-8000-0026BB765291' => __("Mise à jour de la session WebRTC", __FILE__), // WebRTC Update Session
 			'0000022C-0000-1000-8000-0026BB765291' => __("Capacités Wi-Fi", __FILE__), // Wi-Fi Capabilities
 			'0000022D-0000-1000-8000-0026BB765291' => __("Contrôle de la configuration Wi-Fi", __FILE__), // Wi-Fi Configuration Control
 			'0000021E-0000-1000-8000-0026BB765291' => __("État du satellite Wi-Fi", __FILE__), // Wi-Fi Satellite Status
