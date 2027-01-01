@@ -1,5 +1,5 @@
 <?php
-/* Fichier généré par tools/genHapNames.js de NebzHB/hkLibs depuis @homebridge/hap-nodejs 2.3.1.
+/* Fichier généré par tools/genHapNames.js de NebzHB/hkLibs depuis @homebridge/hap-nodejs 2.4.0.
  * Nom lisible de chaque service et caractéristique HomeKit, et des valeurs possibles, par UUID. Les libellés peuvent être corrigés ici :
  * le script les garde quand on le relance. Ils sont écrits en dur dans __() pour que la CI de traduction de chaque plugin les trouve.
  * Dans un plugin, ce fichier est une copie : le modifier dans NebzHB/hkLibs.
@@ -46,9 +46,20 @@ class hapNames {
 			'0000026A-0000-1000-8000-0026BB765291' => __("Assistant", __FILE__), // Assistant
 			'00000127-0000-1000-8000-0026BB765291' => __("Gestion du flux audio", __FILE__), // Audio Stream Management
 			'00000096-0000-1000-8000-0026BB765291' => __("Batterie", __FILE__), // Battery
+			'00008034-0000-1000-8000-0026BB765291' => "Camera AVC Stream Management", // Camera AVC Stream Management — À TRADUIRE : mettre le libellé français dans __()
+			'00008000-0000-1000-8000-0026BB765291' => "Camera Buffer Management", // Camera Buffer Management — À TRADUIRE : mettre le libellé français dans __()
+			'00008010-0000-1000-8000-0026BB765291' => "Camera Capabilities", // Camera Capabilities — À TRADUIRE : mettre le libellé français dans __()
+			'00008080-0000-1000-8000-0026BB765291' => "Camera Client Certificate Management", // Camera Client Certificate Management — À TRADUIRE : mettre le libellé français dans __()
+			'00008032-0000-1000-8000-0026BB765291' => "Camera Global Operating Mode", // Camera Global Operating Mode — À TRADUIRE : mettre le libellé français dans __()
+			'00008050-0000-1000-8000-0026BB765291' => "Camera Key Management", // Camera Key Management — À TRADUIRE : mettre le libellé français dans __()
+			'00008021-0000-1000-8000-0026BB765291' => "Camera Motion Zones", // Camera Motion Zones — À TRADUIRE : mettre le libellé français dans __()
+			'00008031-0000-1000-8000-0026BB765291' => "Camera Multi-Tier RTP Stream Management", // Camera Multi-Tier RTP Stream Management — À TRADUIRE : mettre le libellé français dans __()
 			'0000021A-0000-1000-8000-0026BB765291' => __("Mode de fonctionnement de la caméra", __FILE__), // Camera Operating Mode
+			'00008020-0000-1000-8000-0026BB765291' => "Camera Privacy Zones", // Camera Privacy Zones — À TRADUIRE : mettre le libellé français dans __()
 			'00000204-0000-1000-8000-0026BB765291' => __("Gestion de l'enregistrement de la caméra", __FILE__), // Camera Recording Management
 			'00000110-0000-1000-8000-0026BB765291' => __("Gestion du flux RTP de la caméra", __FILE__), // Camera RTP Stream Management
+			'00008035-0000-1000-8000-0026BB765291' => "Camera Sensor Operating Mode", // Camera Sensor Operating Mode — À TRADUIRE : mettre le libellé français dans __()
+			'00008033-0000-1000-8000-0026BB765291' => "Camera WebRTC Stream Management", // Camera WebRTC Stream Management — À TRADUIRE : mettre le libellé français dans __()
 			'00000097-0000-1000-8000-0026BB765291' => __("Capteur de CO2", __FILE__), // Carbon Dioxide Sensor
 			'0000007F-0000-1000-8000-0026BB765291' => __("Capteur de CO", __FILE__), // Carbon Monoxide Sensor
 			'0000005A-0000-1000-8000-0026BB765291' => __("Relais cloud", __FILE__), // Cloud Relay
@@ -132,10 +143,26 @@ class hapNames {
 			'000000A4-0000-1000-8000-0026BB765291' => __("Identifiant de l'application associée", __FILE__), // App Matching Identifier
 			'00000269-0000-1000-8000-0026BB765291' => __("Disponibilité de la mise à jour des ressources", __FILE__), // Asset Update Readiness
 			'00000005-0000-1000-8000-0026BB765291' => __("Retour audio", __FILE__), // Audio Feedback
+			'0000805D-0000-1000-8000-0026BB765291' => "AVC Stream Negotiation", // AVC Stream Negotiation — À TRADUIRE : mettre le libellé français dans __()
+			'0000805F-0000-1000-8000-0026BB765291' => "AVC Streaming Control", // AVC Streaming Control — À TRADUIRE : mettre le libellé français dans __()
+			'0000805E-0000-1000-8000-0026BB765291' => "AVC Viewer Registration", // AVC Viewer Registration — À TRADUIRE : mettre le libellé français dans __()
 			'00000068-0000-1000-8000-0026BB765291' => __("Niveau de batterie", __FILE__), // Battery Level
 			'00000008-0000-1000-8000-0026BB765291' => __("Luminosité", __FILE__), // Brightness
+			'00008017-0000-1000-8000-0026BB765291' => "Buffer Activity Command", // Buffer Activity Command — À TRADUIRE : mettre le libellé français dans __()
+			'00008014-0000-1000-8000-0026BB765291' => "Buffer Event Command", // Buffer Event Command — À TRADUIRE : mettre le libellé français dans __()
+			'00008015-0000-1000-8000-0026BB765291' => "Buffer Event Sequence Number", // Buffer Event Sequence Number — À TRADUIRE : mettre le libellé français dans __()
+			'00008013-0000-1000-8000-0026BB765291' => "Buffer Upload Command", // Buffer Upload Command — À TRADUIRE : mettre le libellé français dans __()
 			'00000126-0000-1000-8000-0026BB765291' => __("Événement bouton", __FILE__), // Button Event
+			'00008011-0000-1000-8000-0026BB765291' => "Camera Capabilities", // Camera Capabilities — À TRADUIRE : mettre le libellé français dans __()
+			'00008082-0000-1000-8000-0026BB765291' => "Camera Client Certificate", // Camera Client Certificate — À TRADUIRE : mettre le libellé français dans __()
+			'00008083-0000-1000-8000-0026BB765291' => "Camera Client Certificate Status", // Camera Client Certificate Status — À TRADUIRE : mettre le libellé français dans __()
+			'00008081-0000-1000-8000-0026BB765291' => "Camera Client CSR", // Camera Client CSR — À TRADUIRE : mettre le libellé français dans __()
+			'00008055-0000-1000-8000-0026BB765291' => "Camera ICE Candidates", // Camera ICE Candidates — À TRADUIRE : mettre le libellé français dans __()
+			'00008051-0000-1000-8000-0026BB765291' => "Camera Key", // Camera Key — À TRADUIRE : mettre le libellé français dans __()
+			'00008052-0000-1000-8000-0026BB765291' => "Camera Key ID", // Camera Key ID — À TRADUIRE : mettre le libellé français dans __()
 			'0000021D-0000-1000-8000-0026BB765291' => __("Voyant de fonctionnement de la caméra", __FILE__), // Camera Operating Mode Indicator
+			'00008016-0000-1000-8000-0026BB765291' => "Camera Recording Publishing Point", // Camera Recording Publishing Point — À TRADUIRE : mettre le libellé français dans __()
+			'00008022-0000-1000-8000-0026BB765291' => "Camera Zones", // Camera Zones — À TRADUIRE : mettre le libellé français dans __()
 			'00000092-0000-1000-8000-0026BB765291' => __("CO2 détecté", __FILE__), // Carbon Dioxide Detected
 			'00000093-0000-1000-8000-0026BB765291' => __("Niveau de CO2", __FILE__), // Carbon Dioxide Level
 			'00000094-0000-1000-8000-0026BB765291' => __("Pic de CO2", __FILE__), // Carbon Dioxide Peak Level
@@ -153,6 +180,7 @@ class hapNames {
 			'000000E3-0000-1000-8000-0026BB765291' => __("Nom configuré", __FILE__), // Configured Name
 			'00000273-0000-1000-8000-0026BB765291' => __("Surveillance de la connexion", __FILE__), // Connection Health Monitor
 			'0000006A-0000-1000-8000-0026BB765291' => __("État du contact", __FILE__), // Contact Sensor State
+			'00008086-0000-1000-8000-0026BB765291' => "Contributing Sensors", // Contributing Sensors — À TRADUIRE : mettre le libellé français dans __()
 			'0000000D-0000-1000-8000-0026BB765291' => __("Seuil de climatisation", __FILE__), // Cooling Threshold Temperature
 			'00000250-0000-1000-8000-0026BB765291' => __("Empreinte cryptographique", __FILE__), // Crypto Hash
 			'000000A9-0000-1000-8000-0026BB765291' => __("État actuel du purificateur", __FILE__), // Current Air Purifier State
@@ -174,6 +202,7 @@ class hapNames {
 			'00000135-0000-1000-8000-0026BB765291' => __("Visibilité actuelle", __FILE__), // Current Visibility State
 			'00000138-0000-1000-8000-0026BB765291' => __("Transport HAP du flux de données", __FILE__), // Data Stream HAP Transport
 			'00000139-0000-1000-8000-0026BB765291' => __("Interruption du transport HAP du flux de données", __FILE__), // Data Stream HAP Transport Interrupt
+			'00008088-0000-1000-8000-0026BB765291' => "Dewarp", // Dewarp — À TRADUIRE : mettre le libellé français dans __()
 			'00000224-0000-1000-8000-0026BB765291' => __("Champ de vision diagonal", __FILE__), // Diagonal Field Of View
 			'0000011D-0000-1000-8000-0026BB765291' => __("Zoom numérique", __FILE__), // Digital Zoom
 			'00000136-0000-1000-8000-0026BB765291' => __("Ordre d'affichage", __FILE__), // Display Order
@@ -224,6 +253,7 @@ class hapNames {
 			'00000272-0000-1000-8000-0026BB765291' => __("Tampon de métriques plein", __FILE__), // Metrics Buffer Full State
 			'00000021-0000-1000-8000-0026BB765291' => __("Modèle", __FILE__), // Model
 			'00000022-0000-1000-8000-0026BB765291' => __("Mouvement détecté", __FILE__), // Motion Detected
+			'00008087-0000-1000-8000-0026BB765291' => "Motion Enabled", // Motion Enabled — À TRADUIRE : mettre le libellé français dans __()
 			'0000026B-0000-1000-8000-0026BB765291' => __("Bouton multifonction", __FILE__), // Multifunction Button
 			'0000011A-0000-1000-8000-0026BB765291' => __("Muet", __FILE__), // Mute
 			'00000023-0000-1000-8000-0026BB765291' => __("Nom", __FILE__), // Name
@@ -272,6 +302,7 @@ class hapNames {
 			'00000028-0000-1000-8000-0026BB765291' => __("Sens de rotation", __FILE__), // Rotation Direction
 			'00000029-0000-1000-8000-0026BB765291' => __("Vitesse de rotation", __FILE__), // Rotation Speed
 			'0000020E-0000-1000-8000-0026BB765291' => __("État du routeur", __FILE__), // Router Status
+			'00008045-0000-1000-8000-0026BB765291' => "RTP Streaming Control", // RTP Streaming Control — À TRADUIRE : mettre le libellé français dans __()
 			'0000002F-0000-1000-8000-0026BB765291' => __("Saturation", __FILE__), // Saturation
 			'0000008E-0000-1000-8000-0026BB765291' => __("Type d'alarme", __FILE__), // Security System Alarm Type
 			'00000066-0000-1000-8000-0026BB765291' => __("État actuel de l'alarme", __FILE__), // Security System Current State
@@ -282,6 +313,7 @@ class hapNames {
 			'00000117-0000-1000-8000-0026BB765291' => __("Configuration du flux RTP sélectionnée", __FILE__), // Selected RTP Stream Configuration
 			'00000275-0000-1000-8000-0026BB765291' => __("Configuration de maintien de session sélectionnée", __FILE__), // Selected Session Keep-alive Configuration List
 			'00000252-0000-1000-8000-0026BB765291' => __("Configuration de veille sélectionnée", __FILE__), // Selected Sleep Configuration
+			'0000805B-0000-1000-8000-0026BB765291' => "Sensor UUID", // Sensor UUID — À TRADUIRE : mettre le libellé français dans __()
 			'00000030-0000-1000-8000-0026BB765291' => __("Numéro de série", __FILE__), // Serial Number
 			'000000CB-0000-1000-8000-0026BB765291' => __("Index de l'étiquette de service", __FILE__), // Service Label Index
 			'000000CD-0000-1000-8000-0026BB765291' => __("Espace de noms de l'étiquette de service", __FILE__), // Service Label Namespace
@@ -309,11 +341,13 @@ class hapNames {
 			'00000078-0000-1000-8000-0026BB765291' => __("Bloqué", __FILE__), // Status Jammed
 			'00000079-0000-1000-8000-0026BB765291' => __("Batterie faible", __FILE__), // Status Low Battery
 			'0000007A-0000-1000-8000-0026BB765291' => __("Sabotage", __FILE__), // Status Tampered
+			'00008041-0000-1000-8000-0026BB765291' => "Streaming Enabled", // Streaming Enabled — À TRADUIRE : mettre le libellé français dans __()
 			'00000120-0000-1000-8000-0026BB765291' => __("État du streaming", __FILE__), // Streaming Status
 			'000000C5-0000-1000-8000-0026BB765291' => __("Densité de dioxyde de soufre", __FILE__), // Sulphur Dioxide Density
 			'00000268-0000-1000-8000-0026BB765291' => __("Types de ressources pris en charge", __FILE__), // Supported Asset Types
 			'00000207-0000-1000-8000-0026BB765291' => __("Configuration d'enregistrement audio prise en charge", __FILE__), // Supported Audio Recording Configuration
 			'00000115-0000-1000-8000-0026BB765291' => __("Configuration du flux audio prise en charge", __FILE__), // Supported Audio Stream Configuration
+			'00008044-0000-1000-8000-0026BB765291' => "Supported Audio Stream Tiers", // Supported Audio Stream Tiers — À TRADUIRE : mettre le libellé français dans __()
 			'00000205-0000-1000-8000-0026BB765291' => __("Configuration d'enregistrement de la caméra prise en charge", __FILE__), // Supported Camera Recording Configuration
 			'00000144-0000-1000-8000-0026BB765291' => __("Configuration des transitions prise en charge", __FILE__), // Supported Characteristic Value Transition Configuration
 			'00000130-0000-1000-8000-0026BB765291' => __("Configuration du transport de flux de données prise en charge", __FILE__), // Supported Data Stream Transport Configuration
@@ -328,6 +362,7 @@ class hapNames {
 			'00000202-0000-1000-8000-0026BB765291' => __("Configuration du transport de transfert prise en charge", __FILE__), // Supported Transfer Transport Configuration
 			'00000206-0000-1000-8000-0026BB765291' => __("Configuration d'enregistrement vidéo prise en charge", __FILE__), // Supported Video Recording Configuration
 			'00000114-0000-1000-8000-0026BB765291' => __("Configuration du flux vidéo prise en charge", __FILE__), // Supported Video Stream Configuration
+			'00008043-0000-1000-8000-0026BB765291' => "Supported Video Stream Tiers", // Supported Video Stream Tiers — À TRADUIRE : mettre le libellé français dans __()
 			'000000B6-0000-1000-8000-0026BB765291' => __("Oscillation", __FILE__), // Swing Mode
 			'0000022F-0000-1000-8000-0026BB765291' => __("Type de tapotement", __FILE__), // Tap Type
 			'000000A8-0000-1000-8000-0026BB765291' => __("Mode du purificateur", __FILE__), // Target Air Purifier State
@@ -371,6 +406,14 @@ class hapNames {
 			'00000211-0000-1000-8000-0026BB765291' => __("Configuration WAN", __FILE__), // WAN Configuration List
 			'00000212-0000-1000-8000-0026BB765291' => __("État WAN", __FILE__), // WAN Status List
 			'000000B5-0000-1000-8000-0026BB765291' => __("Niveau d'eau", __FILE__), // Water Level
+			'00008057-0000-1000-8000-0026BB765291' => "WebRTC Number Of Active Sessions", // WebRTC Number Of Active Sessions — À TRADUIRE : mettre le libellé français dans __()
+			'00008054-0000-1000-8000-0026BB765291' => "WebRTC Provide Answer", // WebRTC Provide Answer — À TRADUIRE : mettre le libellé français dans __()
+			'00008058-0000-1000-8000-0026BB765291' => "WebRTC Reoffer", // WebRTC Reoffer — À TRADUIRE : mettre le libellé français dans __()
+			'00008053-0000-1000-8000-0026BB765291' => "WebRTC Solicit Offer", // WebRTC Solicit Offer — À TRADUIRE : mettre le libellé français dans __()
+			'00008056-0000-1000-8000-0026BB765291' => "WebRTC Streaming Control", // WebRTC Streaming Control — À TRADUIRE : mettre le libellé français dans __()
+			'0000805A-0000-1000-8000-0026BB765291' => "WebRTC Supported Audio Stream Tiers", // WebRTC Supported Audio Stream Tiers — À TRADUIRE : mettre le libellé français dans __()
+			'00008059-0000-1000-8000-0026BB765291' => "WebRTC Supported Video Stream Tiers", // WebRTC Supported Video Stream Tiers — À TRADUIRE : mettre le libellé français dans __()
+			'0000805C-0000-1000-8000-0026BB765291' => "WebRTC Update Session", // WebRTC Update Session — À TRADUIRE : mettre le libellé français dans __()
 			'0000022C-0000-1000-8000-0026BB765291' => __("Capacités Wi-Fi", __FILE__), // Wi-Fi Capabilities
 			'0000022D-0000-1000-8000-0026BB765291' => __("Contrôle de la configuration Wi-Fi", __FILE__), // Wi-Fi Configuration Control
 			'0000021E-0000-1000-8000-0026BB765291' => __("État du satellite Wi-Fi", __FILE__), // Wi-Fi Satellite Status
